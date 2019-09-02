@@ -13,7 +13,7 @@ cd $projectname
 pipenv install django~=2.2
 . $(pipenv --venv)/bin/activate
 rm -f Pipfile
-django-admin.py startproject --template=https://github.com/RadialDevGroup/heroku-django-template/archive/Django-2.0.zip --name=Procfile --name settings.yml --name settings.yml.example $projectname .
+django-admin.py startproject --template=https://github.com/RadialDevGroup/heroku-django-template/archive/Django-2.2.zip --name=Procfile --name settings.yml --name settings.yml.example $projectname .
 deactivate
 pipenv install --dev
 
